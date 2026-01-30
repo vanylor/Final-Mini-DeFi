@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from "react";
 import { ethers } from "ethers";
 import "./App.css";
+import ActivityFeed from "./ActivityFeed";
 
-const CONTRACT_ADDRESS = "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1";
+const CONTRACT_ADDRESS = "0x5FbDB2315678afecb367f032d93F642f64180aa3";
 const RPC_URL = "http://127.0.0.1:8545";
 
 // Import ABI
@@ -414,7 +415,7 @@ function App() {
                         opacity: loading ? 0.6 : 1
                       }}
                     >
-                      {loading ? "⏳ Processing..." : "💳 Repay Loan"}
+                      {loading ? "⏳ Processing..." : "Repay Loan"}
                     </button>
                   </div>
                 </div>
@@ -423,7 +424,9 @@ function App() {
           </div>
         )}
       </section>
+      <ActivityFeed />
     </div>
+    
   );
 }
 
